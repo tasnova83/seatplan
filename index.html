@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Seat Plan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Exam Seat Plan</h1>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Find Your Exam Seat Plan Easily</h2>
+        <p>Enter your exam and roll number to view your seat, room, and center instantly.</p>
+        <div class="search-box">
+            <select id="examSelect">
+                <option value="">Select Exam</option>
+                <option value="SSC 2026">SSC 2026</option>
+                <option value="HSC 2026">HSC 2026</option>
+            </select>
+            <input type="text" id="rollInput" placeholder="Enter Roll Number ex-101/102">
+            <button onclick="goToResult()">Search</button>
+        </div>
+        <div class="notice">
+            <marquee behavior="scroll" direction="left">Seat plan for SSC 2026 will be published on 15th Jan 2026. Please check your roll number correctly.</marquee>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Public Exam Authority | Seat Plan System</p>
+</footer>
+
+
+<script src="main.js"></script>
+</body>
+</html>
